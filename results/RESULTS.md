@@ -1,6 +1,6 @@
 # Reproducible synthetic experiment
 
-300 training scenarios; 5000 independent scenarios per evaluation environment.
+Each policy is evaluated on the same 5,000 base scenarios and the same 5,000 stress scenarios. The stochastic optimisation uses a separate sample of 300 planning scenarios.
 
 All amounts and companies are fictional. These are simulation outcomes, not observed commercial savings.
 

@@ -13,17 +13,17 @@ python -m supply_lab.experiment --output rerun
 python -m streamlit run app.py
 ```
 
-## Checks on the GitHub version
+## GitHub verification (56 tests)
 
-All 56 tests passed on Windows with Python 3.12.14 and the pinned dependencies. The additional test checks that the dashboard reads the purchasing budget from the case file on initial load and after a configuration change. The dashboard plots mean cost and CVaR side by side.
+All 56 tests passed on Windows with Python 3.12.14 and the pinned dependencies. The suite includes a regression test for reading the purchasing budget on initial load and after a change to the case file. The dashboard plots mean cost and CVaR side by side.
 
 All four plans reached optimal status. Across the four exported CSV files, including 40,000 policy outcomes, the largest absolute difference from the reference run was below 4 × 10⁻¹¹. The separate 120-instance audit had a maximum objective difference of 1.82 × 10⁻¹².
 
-## Original reference run
+## Original reference run (55 tests)
 
 - Installed the local package successfully with `python -m pip install -e . --no-deps`.
 - Ran the full default experiment: four policies; 300 planning scenarios; 5,000 base and 5,000 stress evaluation scenarios. All four optimisation solves returned an optimal status.
-- Ran the final suite in a fresh virtual environment: **55 passed in 4.23 seconds**, with no warnings in that environment.
+- All 55 tests available at the time passed in 4.23 seconds. The GitHub suite above also includes the dashboard budget regression test.
 - Tested the Streamlit application with AppTest: initial rendering produced no application exceptions; changing the purchasing budget from EUR 18,000 to EUR 8,000 and the CVaR weight from 0.5 to 1.0 recomputed feasible plans; stress selection and policy inspection worked.
 - Checked fixed-seed end-to-end repeatability and reconstruction of exported statistics from replication outcomes.
 - Inspected the generated comparison chart for readable labels and intact layout.
@@ -35,9 +35,9 @@ All four plans reached optimal status. Across the four exported CSV files, inclu
 - Validated `CITATION.cff` against the official CFF 1.2.0 JSON schema.
 - Compared **120 additional multi-supplier, multi-product problems** against a separate piecewise-linear epigraph formulation. All objectives matched, with maximum absolute difference **1.82e-12**. The independent calculation also checked scenario losses and exact sorted-tail CVaR.
 
-The core tests include independently known deterministic and CVaR solutions, nonanticipativity, budget/capacity constraints, mass balance, failure scenarios, exact tail calculations, invalid inputs and generator moments. [Separate mathematical review](INDEPENDENT_REVIEW.md) records additional independent checks.
+The core tests include independently known deterministic and CVaR solutions, nonanticipativity, budget/capacity constraints, mass balance, failure scenarios, exact tail calculations, invalid inputs and generator moments. The [mathematical checks](INDEPENDENT_REVIEW.md) list the expected solutions and numerical tolerances.
 
-The second mathematical audit is reproducible with `python scripts/validate_epigraph.py`; its per-instance results are in `results/epigraph_audit.json`. It expresses each product's recourse as the maximum of three affine costs, independently of the production model's inventory-balance variables. Both formulations use HiGHS; this tests the mathematical construction and calculations, not a second solver implementation.
+Run `python scripts/validate_epigraph.py` to compare the two formulations. The [audit results](../results/epigraph_audit.json) list the individual cases. It expresses each product's recourse as the maximum of three affine costs, independently of the production model's inventory-balance variables. Both formulations use HiGHS; this tests the mathematical construction and calculations, not a second solver implementation.
 
 ## Reference environment
 

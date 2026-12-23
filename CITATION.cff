@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If citing this project with the owner's permission, use the following metadata."
+message: "When citing this software with the owner’s permission, use the DOI below. Include the commit identifier for later revisions. See RIGHTS.md for reuse terms."
 type: software
 title: "Supply Chain Decision Lab"
 version: "0.1.0"
@@ -8,7 +8,7 @@ doi: "10.5281/zenodo.25575270"
 url: "https://zenodo.org/records/25575270"
 repository-code: "https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab"
 commit: "301f7325ca139190f451871a4f501ebe4fa91766"
-abstract: "Synthetic procurement optimisation and independent scenario simulation with expected-cost and mean-CVaR policies."
+abstract: "Four procurement policies are compared under uncertain demand and supplier disruptions. A synthetic case combines stochastic optimisation, conditional value at risk and Monte Carlo simulation."
 authors:
   - family-names: Kaheh
     given-names: Zohreh

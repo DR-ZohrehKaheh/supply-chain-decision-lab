@@ -1,7 +1,6 @@
-# Mathematical and numerical review
+# Mathematical and numerical checks
 
-Review date: 2026-12-16. This is a separate AI-assisted technical review of the
-prototype, not external peer review or certification.
+This note summarises computational checks on the prototype dated 16 December 2026. The checks are part of the project documentation. They carry no external peer review or certification. The [original review](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/301f7325ca139190f451871a4f501ebe4fa91766/docs/INDEPENDENT_REVIEW.md) records how the assessment was prepared.
 
 ## Scope inspected
 
@@ -9,7 +8,7 @@ prototype, not external peer review or certification.
 - `src/supply_lab/experiment.py`
 - `app.py` (source review)
 - `config/case.json`
-- Project overview in the original draft and `docs/METHODS.md`
+- [Model assumptions and equations](METHODS.md)
 - Saved procurement plans, summary metrics, paired comparisons and run metadata
 
 The scenario generator, expected-value approximation, two-stage linear program,
@@ -19,9 +18,7 @@ execution checks are recorded separately in the project's validation record.
 
 ## Findings
 
-No mathematical defect was found in the inspected core under its stated input
-conditions. The procurement matrix is shared by every scenario; emergency
-purchases, unmet demand and leftover inventory are scenario-specific. Supplier
+The model commits to one procurement matrix before demand and deliveries are known. Emergency purchases, unmet demand and leftover inventory vary by scenario. Supplier
 capacities and the procurement budget are applied to that shared procurement
 matrix.
 
@@ -56,9 +53,9 @@ simulation sampling error from parameter or training uncertainty and specifies
 the exact meaning of fill rate. The dashboard identifies the settings of the
 displayed run, so unsubmitted form edits do not silently relabel old results.
 
-## Independent numerical checks executed
+## Numerical checks and expected values
 
-| Check | Independently expected result | Observed result |
+| Check | Expected result | Observed result |
 |---|---|---|
 | Deterministic demand of 10, purchase cost 2, sufficient capacity and budget | Order 10; total cost 20 | Matched |
 | Complete delivery failure, demand 10, emergency cap 3, emergency cost 5, shortage cost 20 | Order 0; total cost 155 | Matched |
@@ -81,7 +78,7 @@ project's recourse function as its oracle.
 These are bounded checks of the prototype. They do not prove correctness for all
 possible inputs or establish performance for a real company.
 
-## Interpretation requirements
+## Interpreting the results
 
 - Each scenario is an independent single-week world. The simulation does not
   carry inventory, backlogs or in-transit orders between weeks.
