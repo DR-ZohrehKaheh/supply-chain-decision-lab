@@ -1,0 +1,7 @@
+environment,policy,reference,mean_cost_difference,difference_ci_low,difference_ci_high
+Base,Nominal deterministic,Expected-value,2325.237055783832,2134.3914843117795,2516.0826272558847
+Base,Stochastic expected cost,Expected-value,-2914.983889766865,-3128.8924896038684,-2701.075289929862
+Base,Stochastic mean-CVaR,Expected-value,-2514.1084470398814,-2736.6390028643323,-2291.5778912154306
+Stress,Nominal deterministic,Expected-value,6407.084235389673,6171.589562665884,6642.578908113463
+Stress,Stochastic expected cost,Expected-value,-6797.760978494129,-7086.221011831817,-6509.30094515644
+Stress,Stochastic mean-CVaR,Expected-value,-8087.474338716277,-8365.708028810976,-7809.240648621579

@@ -1,0 +1,32 @@
+{
+  "train_n": 300,
+  "test_n": 5000,
+  "seed": 20261216,
+  "child_seeds": [
+    3240324308,
+    3007267729,
+    629739788
+  ],
+  "risk_weight": 0.5,
+  "alpha": 0.95,
+  "created_utc": "2026-12-16T18:44:03.918739+00:00",
+  "python": "3.12.16",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "source_sha256": {
+    "__init__.py": "93b688a89e979cd2279424aff88f4d8eb2a04ce75d0e13d5db85cfca48a34a31",
+    "core.py": "42b395e466d0f88b2742263234bc47693f0a730c110baf1e918a00bc5dd2512f",
+    "experiment.py": "b9f3df28ec8439a70748d040505a1b8f8aa7d4888035d72f9538c55ddc05953f"
+  },
+  "solver_status": {
+    "Nominal deterministic": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "Expected-value": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "Stochastic expected cost": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "Stochastic mean-CVaR": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  "scenario_assumptions": "Synthetic; independent one-week replications; fixed plans."
+}

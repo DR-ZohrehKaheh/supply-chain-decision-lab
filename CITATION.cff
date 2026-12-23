@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If citing this project with the owner's permission, use the following metadata."
+type: software
+title: "Supply Chain Decision Lab"
+version: 0.1.0
+abstract: "Synthetic procurement optimisation and independent scenario simulation with expected-cost and mean-CVaR policies."
+authors:
+  - family-names: Kaheh
+    given-names: Zohreh
+keywords:
+  - supply chain
+  - stochastic optimisation
+  - simulation
+  - CVaR
+  - decision support

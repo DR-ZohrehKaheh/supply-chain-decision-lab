@@ -1,0 +1,1202 @@
+[
+  {
+    "instance": 0,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0,
+    "lambda": 0,
+    "objective": 331.90078933759736,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 1,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0.2,
+    "lambda": 0.1,
+    "objective": 230.8254952565136,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 2,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0.5,
+    "lambda": 0.5,
+    "objective": 924.0003412053478,
+    "absolute_difference": 3.410605131648481e-13
+  },
+  {
+    "instance": 3,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0.625,
+    "lambda": 2,
+    "objective": 1863.8003486237699,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 4,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0.95,
+    "lambda": 0,
+    "objective": 266.39425483464424,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 5,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0,
+    "lambda": 0.1,
+    "objective": 362.57160042386073,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 6,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0.2,
+    "lambda": 0.5,
+    "objective": 1546.9344974536266,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 7,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0.5,
+    "lambda": 2,
+    "objective": 1433.0953650989086,
+    "absolute_difference": 1.1368683772161603e-12
+  },
+  {
+    "instance": 8,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0.625,
+    "lambda": 0,
+    "objective": 435.2524059624119,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 9,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0.95,
+    "lambda": 0.1,
+    "objective": 207.2837801140144,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 10,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0,
+    "lambda": 0.5,
+    "objective": 895.0009725305264,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 11,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0.2,
+    "lambda": 2,
+    "objective": 1287.9393882738254,
+    "absolute_difference": 4.547473508864641e-13
+  },
+  {
+    "instance": 12,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0.5,
+    "lambda": 0,
+    "objective": 317.2722915369994,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 13,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0.625,
+    "lambda": 0.1,
+    "objective": 726.7499083043039,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 14,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0.95,
+    "lambda": 0.5,
+    "objective": 826.1202632739553,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 15,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0,
+    "lambda": 2,
+    "objective": 1274.6223365093879,
+    "absolute_difference": 4.547473508864641e-13
+  },
+  {
+    "instance": 16,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0.2,
+    "lambda": 0,
+    "objective": 183.06145753242745,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 17,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0.5,
+    "lambda": 0.1,
+    "objective": 302.77899292104894,
+    "absolute_difference": 1.7053025658242404e-13
+  },
+  {
+    "instance": 18,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0.625,
+    "lambda": 0.5,
+    "objective": 979.0133894030429,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 19,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0.95,
+    "lambda": 2,
+    "objective": 1283.6612888230832,
+    "absolute_difference": 6.821210263296962e-13
+  },
+  {
+    "instance": 20,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0,
+    "lambda": 0,
+    "objective": 264.35280476254457,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 21,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0.2,
+    "lambda": 0.1,
+    "objective": 170.84915629792854,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 22,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0.5,
+    "lambda": 0.5,
+    "objective": 840.5696134095854,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 23,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0.625,
+    "lambda": 2,
+    "objective": 1848.0676503258587,
+    "absolute_difference": 9.094947017729282e-13
+  },
+  {
+    "instance": 24,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0.95,
+    "lambda": 0,
+    "objective": 223.4808939813209,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 25,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0,
+    "lambda": 0.1,
+    "objective": 347.51227989010715,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 26,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0.2,
+    "lambda": 0.5,
+    "objective": 841.590430294219,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 27,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0.5,
+    "lambda": 2,
+    "objective": 1518.3534582510872,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 28,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0.625,
+    "lambda": 0,
+    "objective": 305.3450285096233,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 29,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0.95,
+    "lambda": 0.1,
+    "objective": 519.1194013020781,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 30,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0,
+    "lambda": 0.5,
+    "objective": 565.6456458781995,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 31,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0.2,
+    "lambda": 2,
+    "objective": 2495.286815229267,
+    "absolute_difference": 1.8189894035458565e-12
+  },
+  {
+    "instance": 32,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0.5,
+    "lambda": 0,
+    "objective": 306.3725091544626,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 33,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0.625,
+    "lambda": 0.1,
+    "objective": 382.229625556727,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 34,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0.95,
+    "lambda": 0.5,
+    "objective": 874.3978715280257,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 35,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0,
+    "lambda": 2,
+    "objective": 1855.9228680575357,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 36,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0.2,
+    "lambda": 0,
+    "objective": 173.86452914472858,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 37,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0.5,
+    "lambda": 0.1,
+    "objective": 232.18965187420747,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 38,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0.625,
+    "lambda": 0.5,
+    "objective": 564.6263145710972,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 39,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0.95,
+    "lambda": 2,
+    "objective": 2610.863258956432,
+    "absolute_difference": 1.3642420526593924e-12
+  },
+  {
+    "instance": 40,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0,
+    "lambda": 0,
+    "objective": 236.14148077610034,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 41,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0.2,
+    "lambda": 0.1,
+    "objective": 250.48439670202072,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 42,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0.5,
+    "lambda": 0.5,
+    "objective": 781.1567303267387,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 43,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0.625,
+    "lambda": 2,
+    "objective": 1814.7597693876098,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 44,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0.95,
+    "lambda": 0,
+    "objective": 272.36173352483337,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 45,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0,
+    "lambda": 0.1,
+    "objective": 225.61327963137043,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 46,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0.2,
+    "lambda": 0.5,
+    "objective": 1408.5288071482896,
+    "absolute_difference": 6.821210263296962e-13
+  },
+  {
+    "instance": 47,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0.5,
+    "lambda": 2,
+    "objective": 1770.489505894806,
+    "absolute_difference": 9.094947017729282e-13
+  },
+  {
+    "instance": 48,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0.625,
+    "lambda": 0,
+    "objective": 55.43406281728241,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 49,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0.95,
+    "lambda": 0.1,
+    "objective": 262.8234218450841,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 50,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0,
+    "lambda": 0.5,
+    "objective": 605.6194640948937,
+    "absolute_difference": 3.410605131648481e-13
+  },
+  {
+    "instance": 51,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0.2,
+    "lambda": 2,
+    "objective": 1732.1491808465348,
+    "absolute_difference": 9.094947017729282e-13
+  },
+  {
+    "instance": 52,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0.5,
+    "lambda": 0,
+    "objective": 409.95038969687954,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 53,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0.625,
+    "lambda": 0.1,
+    "objective": 275.2681255284247,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 54,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0.95,
+    "lambda": 0.5,
+    "objective": 1412.4735857647984,
+    "absolute_difference": 4.547473508864641e-13
+  },
+  {
+    "instance": 55,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0,
+    "lambda": 2,
+    "objective": 1499.8405139327667,
+    "absolute_difference": 6.821210263296962e-13
+  },
+  {
+    "instance": 56,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0.2,
+    "lambda": 0,
+    "objective": 519.0350195173462,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 57,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0.5,
+    "lambda": 0.1,
+    "objective": 267.1207757484094,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 58,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0.625,
+    "lambda": 0.5,
+    "objective": 570.7969002254825,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 59,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0.95,
+    "lambda": 2,
+    "objective": 1670.0822198081753,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 60,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0,
+    "lambda": 0,
+    "objective": 227.1889672272157,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 61,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0.2,
+    "lambda": 0.1,
+    "objective": 474.4550960206977,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 62,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0.5,
+    "lambda": 0.5,
+    "objective": 764.786540790147,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 63,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0.625,
+    "lambda": 2,
+    "objective": 2332.5458160946355,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 64,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0.95,
+    "lambda": 0,
+    "objective": 512.5675354487082,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 65,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0,
+    "lambda": 0.1,
+    "objective": 140.22519331856353,
+    "absolute_difference": 8.526512829121202e-14
+  },
+  {
+    "instance": 66,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0.2,
+    "lambda": 0.5,
+    "objective": 749.8147341488542,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 67,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0.5,
+    "lambda": 2,
+    "objective": 2030.0995293966594,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 68,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0.625,
+    "lambda": 0,
+    "objective": 645.7182250555086,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 69,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0.95,
+    "lambda": 0.1,
+    "objective": 489.2449563801462,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 70,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0,
+    "lambda": 0.5,
+    "objective": 735.0575570840671,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 71,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0.2,
+    "lambda": 2,
+    "objective": 1815.5352181048745,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 72,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0.5,
+    "lambda": 0,
+    "objective": 373.61116637945537,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 73,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0.625,
+    "lambda": 0.1,
+    "objective": 232.82365672133056,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 74,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0.95,
+    "lambda": 0.5,
+    "objective": 833.1300829494961,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 75,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0,
+    "lambda": 2,
+    "objective": 1793.8149525311758,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 76,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0.2,
+    "lambda": 0,
+    "objective": 292.42648468555757,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 77,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0.5,
+    "lambda": 0.1,
+    "objective": 429.8429372707255,
+    "absolute_difference": 3.410605131648481e-13
+  },
+  {
+    "instance": 78,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0.625,
+    "lambda": 0.5,
+    "objective": 735.2755333145296,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 79,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0.95,
+    "lambda": 2,
+    "objective": 1648.0710083449774,
+    "absolute_difference": 6.821210263296962e-13
+  },
+  {
+    "instance": 80,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0,
+    "lambda": 0,
+    "objective": 327.68362729550086,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 81,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0.2,
+    "lambda": 0.1,
+    "objective": 492.6611810455321,
+    "absolute_difference": 1.7053025658242404e-13
+  },
+  {
+    "instance": 82,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0.5,
+    "lambda": 0.5,
+    "objective": 617.7508564694133,
+    "absolute_difference": 6.821210263296962e-13
+  },
+  {
+    "instance": 83,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0.625,
+    "lambda": 2,
+    "objective": 2279.3411871141748,
+    "absolute_difference": 9.094947017729282e-13
+  },
+  {
+    "instance": 84,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0.95,
+    "lambda": 0,
+    "objective": 633.2297692950043,
+    "absolute_difference": 3.410605131648481e-13
+  },
+  {
+    "instance": 85,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0,
+    "lambda": 0.1,
+    "objective": 339.6501711827928,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 86,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0.2,
+    "lambda": 0.5,
+    "objective": 534.5532014039768,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 87,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0.5,
+    "lambda": 2,
+    "objective": 1935.7537352158106,
+    "absolute_difference": 1.1368683772161603e-12
+  },
+  {
+    "instance": 88,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0.625,
+    "lambda": 0,
+    "objective": 473.59691665437146,
+    "absolute_difference": 2.8421709430404007e-13
+  },
+  {
+    "instance": 89,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0.95,
+    "lambda": 0.1,
+    "objective": 250.048300788852,
+    "absolute_difference": 1.4210854715202004e-13
+  },
+  {
+    "instance": 90,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0,
+    "lambda": 0.5,
+    "objective": 614.481946412123,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 91,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0.2,
+    "lambda": 2,
+    "objective": 1425.7525825843795,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 92,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0.5,
+    "lambda": 0,
+    "objective": 247.06868024472206,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 93,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0.625,
+    "lambda": 0.1,
+    "objective": 172.861533707955,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 94,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0.95,
+    "lambda": 0.5,
+    "objective": 1367.6740796511635,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 95,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0,
+    "lambda": 2,
+    "objective": 1663.519514529408,
+    "absolute_difference": 1.1368683772161603e-12
+  },
+  {
+    "instance": 96,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0.2,
+    "lambda": 0,
+    "objective": 384.0041422853685,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 97,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0.5,
+    "lambda": 0.1,
+    "objective": 281.6144201315812,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 98,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0.625,
+    "lambda": 0.5,
+    "objective": 963.0820764441185,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 99,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0.95,
+    "lambda": 2,
+    "objective": 2036.2739716927663,
+    "absolute_difference": 9.094947017729282e-13
+  },
+  {
+    "instance": 100,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0,
+    "lambda": 0,
+    "objective": 283.3459666776891,
+    "absolute_difference": 1.7053025658242404e-13
+  },
+  {
+    "instance": 101,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0.2,
+    "lambda": 0.1,
+    "objective": 435.5040378754596,
+    "absolute_difference": 1.7053025658242404e-13
+  },
+  {
+    "instance": 102,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0.5,
+    "lambda": 0.5,
+    "objective": 642.3638911797264,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 103,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0.625,
+    "lambda": 2,
+    "objective": 1549.7462897776365,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 104,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0.95,
+    "lambda": 0,
+    "objective": 272.5044655596053,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 105,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0,
+    "lambda": 0.1,
+    "objective": 212.92090683422182,
+    "absolute_difference": 2.842170943040401e-14
+  },
+  {
+    "instance": 106,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0.2,
+    "lambda": 0.5,
+    "objective": 994.7614252103682,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 107,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0.5,
+    "lambda": 2,
+    "objective": 1567.2299018280673,
+    "absolute_difference": 1.1368683772161603e-12
+  },
+  {
+    "instance": 108,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 3,
+    "alpha": 0.625,
+    "lambda": 0,
+    "objective": 371.19391412636446,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 109,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 4,
+    "alpha": 0.95,
+    "lambda": 0.1,
+    "objective": 110.9115846813496,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 110,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 5,
+    "alpha": 0,
+    "lambda": 0.5,
+    "objective": 1603.1199082411724,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 111,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 6,
+    "alpha": 0.2,
+    "lambda": 2,
+    "objective": 1082.218319053259,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 112,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 7,
+    "alpha": 0.5,
+    "lambda": 0,
+    "objective": 297.04612029078993,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 113,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 8,
+    "alpha": 0.625,
+    "lambda": 0.1,
+    "objective": 326.60980731627757,
+    "absolute_difference": 2.2737367544323206e-13
+  },
+  {
+    "instance": 114,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 3,
+    "alpha": 0.95,
+    "lambda": 0.5,
+    "objective": 911.6584756146725,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 115,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 4,
+    "alpha": 0,
+    "lambda": 2,
+    "objective": 561.8635256700755,
+    "absolute_difference": 1.1368683772161603e-13
+  },
+  {
+    "instance": 116,
+    "suppliers": 2,
+    "products": 2,
+    "scenarios": 5,
+    "alpha": 0.2,
+    "lambda": 0,
+    "objective": 168.1449241900024,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 117,
+    "suppliers": 3,
+    "products": 2,
+    "scenarios": 6,
+    "alpha": 0.5,
+    "lambda": 0.1,
+    "objective": 310.4647763443574,
+    "absolute_difference": 5.684341886080802e-14
+  },
+  {
+    "instance": 118,
+    "suppliers": 2,
+    "products": 3,
+    "scenarios": 7,
+    "alpha": 0.625,
+    "lambda": 0.5,
+    "objective": 1137.0401699565598,
+    "absolute_difference": 0.0
+  },
+  {
+    "instance": 119,
+    "suppliers": 3,
+    "products": 3,
+    "scenarios": 8,
+    "alpha": 0.95,
+    "lambda": 2,
+    "objective": 3122.4019987491192,
+    "absolute_difference": 1.8189894035458565e-12
+  }
+]

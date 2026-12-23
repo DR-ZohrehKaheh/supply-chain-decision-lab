@@ -1,0 +1,90 @@
+{
+  "products": [
+    "Resin",
+    "Coating",
+    "Adhesive"
+  ],
+  "suppliers": [
+    "Economy",
+    "Regional",
+    "Local"
+  ],
+  "cost": [
+    [
+      4.8,
+      6.1,
+      7.0
+    ],
+    [
+      5.6,
+      6.8,
+      7.7
+    ],
+    [
+      6.5,
+      7.8,
+      8.6
+    ]
+  ],
+  "capacity": [
+    1550.0,
+    1300.0,
+    950.0
+  ],
+  "budget": 18000,
+  "initial_stock": [
+    100.0,
+    80.0,
+    60.0
+  ],
+  "demand_mean": [
+    1000.0,
+    800.0,
+    600.0
+  ],
+  "demand_cv": [
+    0.2,
+    0.22,
+    0.25
+  ],
+  "demand_correlation": 0.35,
+  "failure_probability": [
+    0.16,
+    0.07,
+    0.025
+  ],
+  "disrupted_fraction": [
+    0.2,
+    0.5,
+    0.8
+  ],
+  "regional_event_probability": 0.08,
+  "regional_fraction": [
+    0.3,
+    0.6,
+    1.0
+  ],
+  "emergency_capacity": [
+    180.0,
+    140.0,
+    110.0
+  ],
+  "emergency_cost": [
+    11.0,
+    14.0,
+    16.0
+  ],
+  "shortage_cost": [
+    30.0,
+    38.0,
+    45.0
+  ],
+  "holding_cost": [
+    0.8,
+    1.0,
+    1.1
+  ],
+  "case_name": "Fjord Surface Works \u2014 fictional sourcing case",
+  "unit": "litres",
+  "currency": "illustrative EUR"
+}

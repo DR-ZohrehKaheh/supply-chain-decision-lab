@@ -1,0 +1,7 @@
+# Exact top-level versions used in the delivered Python 3.12 validation run.
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+matplotlib==3.10.8
+streamlit==1.68.0
+pytest==9.2.0

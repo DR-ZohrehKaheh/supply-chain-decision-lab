@@ -1,0 +1,37 @@
+policy,supplier,product,order_litres
+Nominal deterministic,Economy,Resin,900.0
+Nominal deterministic,Economy,Coating,110.0
+Nominal deterministic,Economy,Adhesive,540.0
+Nominal deterministic,Regional,Resin,0.0
+Nominal deterministic,Regional,Coating,610.0
+Nominal deterministic,Regional,Adhesive,0.0
+Nominal deterministic,Local,Resin,0.0
+Nominal deterministic,Local,Coating,0.0
+Nominal deterministic,Local,Adhesive,0.0
+Expected-value,Economy,Resin,1093.3369615922875
+Expected-value,Economy,Coating,55.4491914165761
+Expected-value,Economy,Adhesive,0.0
+Expected-value,Regional,Resin,0.0
+Expected-value,Regional,Coating,721.9158138140709
+Expected-value,Regional,Adhesive,578.0841861859291
+Expected-value,Local,Resin,0.0
+Expected-value,Local,Coating,0.0
+Expected-value,Local,Adhesive,0.0
+Stochastic expected cost,Economy,Resin,123.31103595449835
+Stochastic expected cost,Economy,Coating,74.08294874502148
+Stochastic expected cost,Economy,Adhesive,0.0
+Stochastic expected cost,Regional,Resin,512.0934040563843
+Stochastic expected cost,Regional,Coating,426.2090584386338
+Stochastic expected cost,Regional,Adhesive,336.5869110833242
+Stochastic expected cost,Local,Resin,345.9942403320507
+Stochastic expected cost,Local,Coating,324.0742244202751
+Stochastic expected cost,Local,Adhesive,279.93153524767416
+Stochastic mean-CVaR,Economy,Resin,151.90202788503134
+Stochastic mean-CVaR,Economy,Coating,148.41216202974334
+Stochastic mean-CVaR,Economy,Adhesive,110.58641735692106
+Stochastic mean-CVaR,Regional,Resin,761.202806259483
+Stochastic mean-CVaR,Regional,Coating,299.39582744368056
+Stochastic mean-CVaR,Regional,Adhesive,239.4013662968364
+Stochastic mean-CVaR,Local,Resin,170.5808861327133
+Stochastic mean-CVaR,Local,Coating,452.9335562563839
+Stochastic mean-CVaR,Local,Adhesive,326.4855576109028
