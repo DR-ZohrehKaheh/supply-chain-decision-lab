@@ -1,6 +1,6 @@
 # Mathematical and numerical checks
 
-This note summarises computational checks on the prototype dated 16 December 2026. The checks are part of the project documentation. They carry no external peer review or certification. The [original review](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/301f7325ca139190f451871a4f501ebe4fa91766/docs/INDEPENDENT_REVIEW.md) records how the assessment was prepared.
+This note summarises computational checks on the prototype dated 16 December 2026. The checks are part of the project documentation. They carry no external peer review or certification. The [validation record](VALIDATION.md) describes the test environment, the reference run and how to reproduce the checks.
 
 ## Scope inspected
 
