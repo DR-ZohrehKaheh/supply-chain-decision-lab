@@ -6,6 +6,8 @@ All amounts and companies are fictional. These are simulation outcomes, not obse
 
 ## What does resilience cost?
 
+[Compare the four policies interactively](https://dr-zohrehkaheh.github.io/procurement.html) by varying the share of stress weeks. The calculator combines the means in this [results table](summary.csv) with fixed purchasing plans.
+
 The risk-aware plan (stochastic mean-CVaR) fills **93.36%** of demand on average under stress, compared with **91.51%** for stochastic expected cost. This is a gain of **1.85 percentage points**.
 
 ![Weekly mean cost for two policies in simulated baseline and stress settings](procurement-comparison.svg)
