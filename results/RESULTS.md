@@ -4,6 +4,25 @@ Each policy is evaluated on the same 5,000 base scenarios and the same 5,000 str
 
 All amounts and companies are fictional. These are simulation outcomes, not observed commercial savings.
 
+## What does resilience cost?
+
+The risk-aware plan (stochastic mean-CVaR) fills **93.36%** of demand on average under stress, compared with **91.51%** for stochastic expected cost. This is a gain of **1.85 percentage points**.
+
+![Weekly mean cost for two policies in simulated baseline and stress settings](procurement-comparison.svg)
+
+| Comparison with stochastic expected cost | Baseline | Stress |
+| --- | ---: | ---: |
+| Change in mean weekly cost | +1.94% | −4.30% |
+| Approximate change in illustrative EUR | +401 | −1,290 |
+
+**How often would stress need to occur?** If the two plans stay fixed and the only criterion is mean cost, weighting these two environments gives equal mean costs at a stress share of about 23.7%. With 30% weight on stress, for example, the risk-aware plan costs about €106 less per simulated week. These are illustrative weights. The simulation does not estimate the chance of disruption.
+
+The calculation uses the unrounded means in [summary.csv](summary.csv). Multiply each policy’s baseline mean by the baseline share and its stress mean by the stress share, then add. The model also lets a buyer weigh tail costs and shortages.
+
+[Model assumptions](../docs/METHODS.md) · [Numerical verification](../docs/VALIDATION.md)
+
+## All four policies
+
 | Environment | Policy | Mean cost | CVaR cost | Mean fill rate |
 |---|---|---:|---:|---:|
 | Base | Nominal deterministic | 25,856.94 | 72,745.57 | 89.04% |

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" width="760" height="408" role="img" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif"><title id="title">How much does resilience cost? / PROCUREMENT   /   SIMULATED WEEKLY COSTS IN EUR</title>
+<rect x="0" y="0" width="760" height="408" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="408" rx="0" fill="#007972"/>
+<text x="34" y="37" fill="#007972" font-size="17" font-weight="700" text-anchor="start">PROCUREMENT   /   SIMULATED WEEKLY COSTS IN EUR</text>
+<text x="34" y="78" fill="#102f47" font-size="30" font-weight="700" text-anchor="start">How much does resilience cost?</text>
+<rect x="34" y="105" width="16" height="16" rx="3" fill="#102f47"/>
+<text x="59" y="119" fill="#465f75" font-size="18" font-weight="600" text-anchor="start">Minimise expected cost</text>
+<rect x="354" y="105" width="16" height="16" rx="3" fill="#007972"/>
+<text x="379" y="119" fill="#465f75" font-size="18" font-weight="600" text-anchor="start">Include tail risk</text>
+<rect x="142" y="149" width="299.9" height="29" rx="3" fill="#102f47"/>
+<text x="451.9" y="171" fill="#102f47" font-size="20" font-weight="700" text-anchor="start">20,617</text>
+<rect x="142" y="191" width="305.8" height="29" rx="3" fill="#007972"/>
+<text x="457.8" y="213" fill="#102f47" font-size="20" font-weight="700" text-anchor="start">21,018</text>
+<rect x="142" y="255" width="436.5" height="29" rx="3" fill="#102f47"/>
+<text x="588.5" y="277" fill="#102f47" font-size="20" font-weight="700" text-anchor="start">30,002</text>
+<rect x="142" y="297" width="417.7" height="29" rx="3" fill="#007972"/>
+<text x="569.7" y="319" fill="#102f47" font-size="20" font-weight="700" text-anchor="start">28,712</text>
+<text x="34" y="190" fill="#102f47" font-size="20" font-weight="600" text-anchor="start">Baseline</text>
+<text x="34" y="296" fill="#102f47" font-size="20" font-weight="600" text-anchor="start">Stress</text>
+<path d="M32 347L728 347" stroke="#daebee" stroke-width="2" fill="none"/>
+<text x="34" y="385" fill="#465f75" font-size="17" font-weight="400" text-anchor="start">5,000 weeks per setting   /   Matched scenarios   /   Illustrative costs</text>
+</svg>
